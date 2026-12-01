@@ -27,9 +27,9 @@ section {
 }
 
 .boxes {
-  display: flex;            
-  align-items: stretch;     
-  gap: 100px;               
+  display: flex;
+  align-items: flex-start;
+  gap: 100px;
 }
 
 .item { flex-basis: 200px; }
@@ -125,7 +125,6 @@ header h1, header p {
   background-color: #F6AE2D; 
   border-radius: 5px;
 }
-
 .menu-bar {
   display: flex;
   justify-content: center;
@@ -182,4 +181,61 @@ header h1, header p {
 
 .menu-btn:active {
   transform: scale(0.95);
+}
+
+.subject-card {
+  width: 260px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.subject-btn {
+  width: 100%;
+  background-image: linear-gradient(144deg, #F6AE2D, #A40606 50%, #5A0002);
+  border: 0;
+  border-radius: 8px;
+  padding: 3px;
+  cursor: pointer;
+  font-size: 18px;
+  font-weight: 700;
+  transition: transform 0.2s;
+}
+
+.subject-btn span {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #230007;
+  color: #EDF2F4;
+  padding: 12px 18px;
+  border-radius: 6px;
+  transition: background 0.3s;
+}
+
+.subject-btn:hover span,
+.subject-btn.active span {
+  background: none;
+  color: #ffffff;
+}
+
+.subject-btn i {
+  transition: transform 0.3s ease;
+}
+
+.subject-btn.active i {
+  transform: rotate(180deg);
+}
+
+.subject-desc {
+  display: none;
+  margin-top: 15px;
+  color: #230007;
+  font-size: 15px;
+  line-height: 1.5;
+  text-align: left;
+}
+
+.subject-desc.open {
+  display: block;
 }
